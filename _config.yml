@@ -1,95 +1,62 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
-
-theme: minimal-mistakes-jekyll
-minimal_mistakes_skin:   "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum" "sunrise"
+theme: minimal-craft
+theme_skin: "forest"
 
 ads: true
-
-# Jekyll specific
-future: true
-
+future: false
+timezone: Europe/Copenhagen
 
 # Site Settings
-locale                   : "da"
-title                    : "Cykel-ruter.dk"
-title_separator          : false # "-"
-subtitle                 : "Alt om cykelruter og cykelferie"
-logo                     : "/assets/images/logo-40x40.png"
-name                     : "Cykelferie og cykelruter i Østjylland, Sydjylland og Vestjylland - Danmark"
-description              : "Danmark er et helt fantastisk sted at tage på cykelferie. Vi har beskrevet cykelruter i Østjylland, Sydjylland og Vestjylland."
-url                      : "https://www.cykel-ruter.dk" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "lsolesen/cykel-ruter-dk-jekyll" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
-teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-breadcrumbs              : true # true, false (default)
-words_per_minute         : 200
+locale: "da"
+title: "Cykel-ruter.dk"
+title_separator: false
+subtitle: "Alt om cykelruter og cykelferie"
+logo: "/assets/images/logo-40x40.png"
+name: "Cykelferie og cykelruter i Østjylland, Sydjylland og Vestjylland - Danmark"
+description: "Danmark er et helt fantastisk sted at tage på cykelferie. Vi har beskrevet cykelruter i Østjylland, Sydjylland og Vestjylland."
+url: "https://www.cykel-ruter.dk"
+baseurl: ""
+repository: "lsolesen/cykel-ruter-dk-jekyll"
+teaser:
+og_image: "/android-chrome-512x512.png"
+breadcrumbs: true
+words_per_minute: 200
+
 comments:
-  provider               : false # disqus ## false # "custom" # "disqus" # "staticman_v2" # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
-  disqus:
-    shortname            : "cykelruter"
+  provider: false
+
 atom_feed:
-  path                   : # blank (default) uses feed.xml
+  path:
 
 signup:
   enabled: true
-  provider: mailchimp # false
+  provider: mailchimp
   url: https://legestue.us1.list-manage.com/subscribe/post?u=0e768d72de9dc35f20ab9159e&amp;id=4bbfadf292&amp;f_id=00ce78e2f0
   recaptcha: b_0e768d72de9dc35f20ab9159e_4bbfadf292
 
-after_footer_scripts:
-  - /assets/js/bundle.js
-
-# reCaptcha
-# Register your domain at https://www.google.com/recaptcha/ and choose reCAPTCHA V2
-# reCaptcha:
-#  enabled: true
-#  siteKey: "6LdCtVoUAAAAADcxG1WekIUuEuJy3YPoQ8DtbzK8"
-#  # Encrypt reCaptcha secret key using Staticman /encrypt endpoint
-#  # For more information, https://staticman.net/docs/encryption
-#  secret: "B6TmweBhBmEXsUUZKFEXOuFbAOHGBluvOCpsyTzAR+jjB5IkDNXzQo2NmMt8alWLWHh1HentKbOWAOx7HCl7AH3qgSeGWIvaTV99lKC8IakuyWGd2ZJR+eGxqN5RbmiNA1e4NXT4Z3DEMzq89iM/1VFkjSOY+LqAtWkdpJQTIGQ="
-
-
 # SEO Related
-google_site_verification : Z0xMG6fczOce5y_gbIt05rXkTditFOCGzgQCFsWGMLw
-bing_site_verification   :
-alexa_site_verification  :
-yandex_site_verification : a7755c2aa0aa66c0
-
+google_site_verification: Z0xMG6fczOce5y_gbIt05rXkTditFOCGzgQCFsWGMLw
+yandex_site_verification: a7755c2aa0aa66c0
 
 # Social Sharing
 twitter:
-  username               : "lsolesen"
+  username: "lsolesen"
 facebook:
-  username               : "lsolesen"
-  app_id                 :
-  publisher              :
-og_image                 : # Open Graph/Twitter default site image
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
+  username: "lsolesen"
+
 social:
-  type                   : "Organization" # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type: "Organization"
+  name:
+  links:
     - "https://www.pinterest.dk/cykelruter/"
     - "https://www.facebook.com/cykelruterdk"
     - "https://www.youtube.com/channel/UCfUF4e8PVP8wsU0GDPX3XwA"
 
-
-# Site search
+# Site search (Pagefind)
 search: true
+search_provider: pagefind
 
-
-# Analytics
 analytics:
-  provider               : false # "google-universal" # false # false (default), "google", "google-universal", "custom"
-  google:
-    tracking_id          : ""
-
+  provider: false
 
 footer:
   links:
@@ -106,10 +73,9 @@ footer:
       icon: "fas fa-fw fa-mug-hot"
       url: "https://www.buymeacoffee.com/lsolesen"
     - label: "Køb cykelkort*"
-      icon: "fas fa fa-map-marker"
+      icon: "fas fa-fw fa-map-marker-alt"
       url: "https://www.scanmaps.dk/catalogsearch/result/?q=cykelkort&G=020"
 
-# Site Author
 author:
   name: "Cykel-ruter.dk"
   bio: "Vi har skrevet om cykelruter og cykelferie i Danmark - særligt i Østjylland, Sydjylland og Vestjylland."
@@ -131,62 +97,50 @@ author:
       icon: "fas fa-fw fa-mug-hot"
       url: "https://www.buymeacoffee.com/lsolesen"
     - label: "Køb cykelkort*"
-      icon: "fas fa fa-map-marker"
+      icon: "fas fa-fw fa-map-marker-alt"
       url: "https://www.scanmaps.dk/catalogsearch/result/?q=cykelkort&G=020"
 
-
-# Reading Files
 include:
-  - .htaccess
   - _pages
   - .nojekyll
+
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
-  - vendor
+  - "*:Zone.Identifier"
+  - "*.zip"
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache
+  - .jekyll-cache
   - .sass-cache
-  - assets/js/plugins
-  - assets/js/_main.js
-  - assets/js/vendor
-  - Capfile
-  - CHANGELOG
-  - config
+  - _scripts
+  - admin
+  - audit.json
+  - broken_links.txt
   - Gemfile
   - Gemfile.lock
-  - Gruntfile.js
-  - gulpfile.js
   - LICENSE
-  - log
   - node_modules
   - package.json
-  - Rakefile
+  - package-lock.json
+  - pagefind.yml
   - README
+  - README.md
+  - src
   - tmp
-  - /docs # ignore Minimal Mistakes /docs
-  - /test # ignore Minimal Mistakes /test
-keep_files:
-  - .git
-  - .svn
+  - vendor
+
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
-
-# Build settings
 github: [metadata]
-
-
-# Conversion
 markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
-
-# Markdown Processing
 kramdown:
   input: GFM
   hard_wrap: false
@@ -197,79 +151,29 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
-
-# Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed
+  quiet_deps: true
 
-
-# Outputting
 permalink: /:categories/:title/
-paginate: 500 # amount of posts to show
+paginate: 500
 paginate_path: /page/:num/
-timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
-
-# Plugins
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-feed
-  - jemoji
   - jekyll-redirect-from
   - jekyll-include-cache
-  - jekyll-brotli
 
-
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-
-
-# Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
   type: liquid
   path: /categories/
 tag_archive:
   type: liquid
   path: /tags/
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
 
-
-# HTML Compression
-# - https://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
-
-
-# Collections
 collections:
   routes:
     output: true
@@ -278,14 +182,11 @@ collections:
     output: true
     permalink: /go/:path/
 
-
-# Defaults
 defaults:
   - scope:
       path: "page"
     values:
       sitemap: false
-  # _posts
   - scope:
       path: ""
       type: posts
@@ -294,14 +195,13 @@ defaults:
       breadcrumbs: true
       author_profile: true
       read_time: true
-      comments: true
+      comments: false
       share: true
       related: true
       toc: true
       sidebar:
         title: "Populære sider"
         nav: blog
-# _pages
   - scope:
       path: ""
       type: pages
@@ -310,19 +210,19 @@ defaults:
       breadcrumbs: true
       author_profile: true
       read_time: true
-      comments: true
+      comments: false
       share: true
       related: true
       toc: true
-# _routes
   - scope:
       path: ""
       type: routes
     values:
       layout: routes
+      breadcrumbs: true
       author_profile: true
       read_time: true
-      comments: true
+      comments: false
       share: true
       related: true
       toc: true
@@ -334,14 +234,79 @@ defaults:
       sidebar:
         title: "Populære sider"
         nav: blog
-# _redirects
   - scope:
       path: ""
       type: redirects
     values:
-      layout: redirect
+      layout: null
       author_profile: false
       read_time: false
       comments: false
       share: false
       related: false
+      sitemap: false
+      search: false
+
+pwa:
+  enabled: true
+  short_name: "Cykel-ruter"
+  cache_version: "v4"
+  # icon_maskable: "/maskable-icon-512x512.png" # fjern # når filen er genereret i roden
+
+sitemap:
+  min_words: 150
+
+not_found:
+  title: "404 – Siden kunne ikke findes"
+  intro: "Siden blev ikke fundet. Brug søgningen eller find din næste cykeltur blandt guiderne nedenfor."
+  overlay_image: "https://images.unsplash.com/photo-1523210299746-f23a7af1a413?auto=format&fit=crop&w=1200&q=80"
+  actions:
+    - label: "Find de bedste cykelkort 🗺"
+      url: "/cykelkort/"
+      btn_class: "btn--light-outline"
+    - label: "Se alle cykelruterne 🧭"
+      url: "/cykelruter-danmark/"
+      btn_class: "btn--light-outline"
+  featured_tag: "featured"
+  featured_heading: "Mest populære sider"
+  featured_limit: 8
+  recent_heading: "Tjek de nyeste indlæg på cykel-ruter.dk"
+  recent_limit: 8
+  blog_cta_label: "Se alle blogindlæg"
+  cards:
+    - image_path: "https://c.pxhere.com/photos/8e/b5/family_cycling_bike_landscape_summer_sky_north_sea_sylt-723487.jpg!d"
+      url: "/cykelruter-danmark/"
+      title: "Cykelruter i Danmark"
+      excerpt: "Vi har samlet en perlerække af forslag til cykelture i Danmark, så du nemt kan planlægge din næste tur."
+      btn_label: "Se cykelruter i Danmark"
+      btn_class: "btn--success"
+    - image_path: "https://images.unsplash.com/photo-1603536764976-e2d8a6d805fc?auto=format&fit=crop&w=400&q=80"
+      url: "/cykelferie/"
+      title: "Cykelferie"
+      excerpt: "Overvejer du at tage på cykelferie, men er i tvivl om planlægningen? Denne guide hjælper dig godt fra start."
+      btn_label: "Læs om cykelferie"
+      btn_class: "btn--success"
+    - image_path: "https://images.unsplash.com/photo-1601839554994-e36fcc65da74?auto=format&fit=crop&w=400&q=80"
+      url: "/planlaegning-cykeltur/"
+      title: "Planlægning"
+      excerpt: "Det betaler sig at planlægge et par ting på forhånd – det gør hele cykelturen mere behagelig."
+      btn_label: "Læs om planlægning"
+      btn_class: "btn--success"
+    - image_path: "https://images.unsplash.com/photo-1504697570352-47c3bbc09af9?auto=format&fit=crop&w=400&q=80"
+      url: "/cykelkort/"
+      title: "Cykelkort"
+      excerpt: "Et detaljeret cykelkort gør det nemt at finde vej. Se vores anbefalinger til cykelkort over Danmark."
+      btn_label: "Vælg cykelkort"
+      btn_class: "btn--success"
+    - image_path: "https://images.unsplash.com/photo-1551425217-96edd854ad40?auto=format&fit=crop&w=400&q=80"
+      url: "/nationale-cykelruter/"
+      title: "Danske nationalruter"
+      excerpt: "Danmark har 11 nationale cykelruter på hele 4.233 km cykelvenlige strækninger på kryds og tværs af landet."
+      btn_label: "Find nationale cykelruter"
+      btn_class: "btn--success"
+    - image_path: "https://images.unsplash.com/photo-1551425217-96edd854ad40?auto=format&fit=crop&w=400&q=80"
+      url: "/regionale-cykelruter/"
+      title: "Danske regionalruter"
+      excerpt: "Udforsk netværket af regionale cykelruter i Danmark og find de tilhørende regionale cykelkort."
+      btn_label: "Find regionale cykelruter"
+      btn_class: "btn--success"

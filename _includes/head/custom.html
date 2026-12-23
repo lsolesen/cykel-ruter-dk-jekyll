@@ -1,41 +1,27 @@
-{% include adsense.html %}
+{% comment %} _includes/head/custom.html {% endcomment %}
+{% if jekyll.environment == 'production' %}
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T6856BC');</script>
+<!-- End Google Tag Manager -->
+{% endif %}
 
+{% include adsense.html %}
 {% include head/favicon.html %}
 
 {% if page.sitemap == false or page.robots %}
-  <meta name="robots" content="{{ page.robots | default: "noindex" }}">
+  <meta name="robots" content="{{ page.robots | default: 'noindex, follow' }}">
 {% endif %}
-
-<script>
-// Check compatibility for the browser we're running this in
-if ("serviceWorker" in navigator) {
-  if (navigator.serviceWorker.controller) {
-    console.log("[{{ site.title }}] active service worker found, no need to register");
-  } else {
-    // Register the service worker
-    navigator.serviceWorker
-      .register("{{ site.baseurl }}/pwabuilder-sw.js", {
-        scope: "./"
-      })
-      .then(function (reg) {
-        console.log("[{{ site.title }}] Service worker has been registered for scope: " + reg.scope);
-      });
-  }
-}
-</script>
-<!-- end custom head snippets -->
 
 <script>
   (function (s, e, n, d, er) {
     s['Sender'] = er;
-    s[er] = s[er] || function () {
-      (s[er].q = s[er].q || []).push(arguments)
-    }, s[er].l = 1 * new Date();
-    var a = e.createElement(n),
-        m = e.getElementsByTagName(n)[0];
-    a.async = 1;
-    a.src = d;
-    m.parentNode.insertBefore(a, m)
+    s[er] = s[er] || function () { (s[er].q = s[er].q || []).push(arguments) }, s[er].l = 1 * new Date();
+    var a = e.createElement(n), m = e.getElementsByTagName(n)[0];
+    a.async = 1; a.src = d; m.parentNode.insertBefore(a, m);
   })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
-  sender('472623af589345')
+  sender('472623af589345');
 </script>

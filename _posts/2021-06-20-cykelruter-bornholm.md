@@ -89,7 +89,7 @@ Her følger du kyststrækningen mellem Allinge, Gudhjem og Svaneke. Du kan cykle
 
 Hvis du gerne vil ud og træne på landevejsraceren på Bornholm, så kan jeg anbefale, at du kigger på [Magnus Corts ruteforslag](https://bornholm.info/6-cykelruter-magnus-cort/).
 
-{% include video provider=youtube id=nf7hIUNeajI %}
+{% include video provider="youtube" id="nf7hIUNeajI" %}
 
 Magnus Cort kan godt lide en kuperet rute, og han har valgt følgende forslag, som du kan læse mere om på [bornholm.info](https://bornholm.info/6-cykelruter-magnus-cort/).
 

@@ -1,0 +1,9 @@
+{% comment %} _includes/footer/custom.html {% endcomment %}
+<script>
+if (document.querySelector('form.calculator')) {
+  var s = document.createElement('script');
+  s.src = '{{ "/assets/js/bundle.js" | relative_url }}';
+  s.defer = true;
+  document.body.appendChild(s);
+}
+</script>
